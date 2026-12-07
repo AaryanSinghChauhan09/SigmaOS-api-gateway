@@ -46,7 +46,11 @@ pub struct Response {
 
 impl Response {
     pub fn new(status: u16) -> Self {
-        Self { status, headers: HashMap::new(), body: Vec::new() }
+        Self {
+            status,
+            headers: HashMap::new(),
+            body: Vec::new(),
+        }
     }
 
     pub fn with_header(mut self, key: impl Into<String>, value: impl Into<String>) -> Self {
@@ -111,7 +115,10 @@ pub struct ApiGateway {
 
 impl ApiGateway {
     pub fn new() -> Self {
-        Self { routes: Vec::new(), middleware: Vec::new() }
+        Self {
+            routes: Vec::new(),
+            middleware: Vec::new(),
+        }
     }
 
     pub fn add_middleware(&mut self, mw: Middleware) {
@@ -119,7 +126,10 @@ impl ApiGateway {
     }
 
     pub fn add_route(&mut self, pattern: impl Into<String>, handler: Handler) {
-        self.routes.push(Route { pattern: pattern.into(), handler });
+        self.routes.push(Route {
+            pattern: pattern.into(),
+            handler,
+        });
     }
 
     fn match_route(&self, path: &str) -> Option<&Route> {
@@ -130,7 +140,9 @@ impl ApiGateway {
         for mw in &self.middleware {
             mw(&mut req)?;
         }
-        let route = self.match_route(&req.path).ok_or_else(|| GatewayError::NotFound(req.path.clone()))?;
+        let route = self
+            .match_route(&req.path)
+            .ok_or_else(|| GatewayError::NotFound(req.path.clone()))?;
         (route.handler)(&req)
     }
 }
