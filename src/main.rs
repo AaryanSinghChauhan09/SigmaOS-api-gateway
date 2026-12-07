@@ -1,4 +1,4 @@
-use sigmaos_api_gateway::{ApiGateway, GatewayError, Request, Response};
+use sigmaos_api_gateway::{ApiGateway, Request, Response};
 
 fn usage() -> ! {
     eprintln!("usage: sigmaos-api-gateway");

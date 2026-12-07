@@ -147,12 +147,17 @@ impl ApiGateway {
     }
 }
 
+impl Default for ApiGateway {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 fn path_match(pattern: &str, path: &str) -> bool {
     if pattern == "*" {
         return true;
     }
-    if pattern.ends_with('*') {
-        let prefix = &pattern[..pattern.len() - 1];
+    if let Some(prefix) = pattern.strip_suffix('*') {
         return path.starts_with(prefix);
     }
     pattern == path
