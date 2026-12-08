@@ -125,7 +125,7 @@ fn main() -> ExitCode {
         }
         other => {
             eprintln!("sigmaos-api-gateway: unknown command: {other}");
-            return ExitCode::from(2);
+            ExitCode::from(2)
         }
     }
 }
