@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-api-gateway CLI — route real requests through the gateway.
 //!
 //! Commands:

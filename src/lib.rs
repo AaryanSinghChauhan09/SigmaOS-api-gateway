@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! Simple API gateway for SigmaOS.
 //!
 //! Route-based request routing, middleware chain, and request/response
