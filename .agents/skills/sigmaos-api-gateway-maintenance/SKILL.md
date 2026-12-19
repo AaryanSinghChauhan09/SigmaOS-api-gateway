@@ -1,6 +1,6 @@
 ---
 name: sigmaos-api-gateway-maintenance
-description: Maintain SigmaOS-api-gateway (system): Simple API gateway with route-based request routing and middleware
+description: "Maintain SigmaOS-api-gateway (system): Simple API gateway with route-based request routing and middleware"
 ---
 
 # SigmaOS-api-gateway Maintenance & Parity Skill
