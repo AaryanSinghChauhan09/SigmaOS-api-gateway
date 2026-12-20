@@ -1,6 +1,6 @@
 # SigmaOS-api-gateway
 
-No GitHub description is set; component scope remains unclassified.
+Simple API gateway with route-based request routing and middleware.
 
 - **Category:** Web Services
 - **Engine:** web_server
