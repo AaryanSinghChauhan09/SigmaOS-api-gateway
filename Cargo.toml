@@ -3,7 +3,7 @@ name = "sigmaos-api-gateway"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS api-gateway component"
+description = "Simple API gateway with route-based request routing and middleware"
 
 [lib]
 name = "sigmaos_api_gateway"
