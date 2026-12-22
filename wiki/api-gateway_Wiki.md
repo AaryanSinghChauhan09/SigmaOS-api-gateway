@@ -4,7 +4,7 @@ Simple API gateway with route-based request routing and middleware
 
 ## Component contract
 
-- **Provides:** api-gateway, routing, middleware
+- **Provides:** `api-gateway`, `routing`, `middleware`
 - **Maturity:** Implemented
 - **Language:** rust
 
